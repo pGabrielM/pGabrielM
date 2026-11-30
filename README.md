@@ -1,44 +1,30 @@
 # Gabriel Paolini de Miranda
 
-### Engenheiro de Software · Backend, Plataforma e Produtos Digitais
+### Software Engineer · Full Stack · Applied AI
 
-Construo sistemas confiáveis para problemas que exigem integração, segurança e operação contínua.
-Atuo com APIs, arquitetura de software, IAM, CI/CD, automações com IA e aplicações web modernas.
+[Versão em português](README.pt-BR.md)
 
-- **Backend e arquitetura:** PHP, Laravel, Node.js, TypeScript, Python, REST APIs, integrações e jobs assíncronos.
-- **Plataforma e segurança:** Docker, CI/CD, GitLab, Nginx, Keycloak, OAuth2, OpenID Connect, JWT e SSO.
-- **Dados e operação:** PostgreSQL, Oracle, Redis, observabilidade, performance e sustentação de sistemas críticos.
-- **Frontend:** React, Next.js, TypeScript, Tailwind CSS e design systems.
+I build applications end to end, from interface to database, with a focus on security, AI and performance.
 
-## Projetos em destaque
+I work across the whole development lifecycle: front end, back end, APIs, databases, identity and access management (IAM), CI/CD and AI-powered automation, both creating new systems and modernizing existing ones.
 
-Cada projeto público tem CI no GitHub Actions, README com a arquitetura e uma demonstração no ar.
+## Featured projects
 
-### Aplicações completas
-
-| Projeto | O que demonstra |
+| Project | What it is |
 | --- | --- |
-| [Resume Score AI](https://resume.letinfo.dev) | Produto SaaS em produção: análise de currículo por IA, Auth.js, Stripe, analytics e funil Meta com Pixel + Conversions API. *(código privado)* |
-| [Task Forge](https://github.com/pGabrielM/taskforge-web) · [demo](https://taskforge.letinfo.dev/demo) | Gestão de projetos para freelancers: kanban com arrastar e soltar, timer de horas, clientes e portal público para o cliente. |
-| [Form Flow](https://github.com/pGabrielM/formflow-platform) · [demo](https://formflow.letinfo.dev/demo) | Construtor de formulários com link público, análise de respostas (NPS), CSV e webhooks com proteção contra SSRF. |
-| [Pulse Board](https://github.com/pGabrielM/pulseboard-realtime) · [demo](https://pulseboard.letinfo.dev/demo) | Monitor de uptime com painel ao vivo (Server-Sent Events), incidentes automáticos e página de status pública. |
-| [Op Sphere](https://github.com/pGabrielM/opsphere-console) · [demo](https://opsphere.letinfo.dev/demo) | Central de operações para times de TI: catálogo de serviços, runbooks em Markdown, incidentes com linha do tempo e busca global. |
+| [Resume Score AI](https://resume.letinfo.dev) | SaaS in production: AI resume analysis with Next.js, PostgreSQL, Prisma, Stripe and the Vercel AI SDK. *(private code)* |
+| [TaskForge](https://github.com/pGabrielM/taskforge-web) · [demo](https://taskforge.letinfo.dev/demo) | Project management for freelancers: drag-and-drop kanban, time tracking, clients and a read-only client portal. |
+| [FormFlow](https://github.com/pGabrielM/formflow-platform) · [demo](https://formflow.letinfo.dev/demo) | Form builder with public links and embeds, response analytics (NPS), CSV export and SSRF-guarded webhooks. |
+| [PulseBoard](https://github.com/pGabrielM/pulseboard-realtime) · [demo](https://pulseboard.letinfo.dev/demo) | Uptime monitoring with a live dashboard (Server-Sent Events), automatic incidents and public status pages. |
+| [ItSphere](https://github.com/pGabrielM/itsphere-console) · [demo](https://itsphere.letinfo.dev/demo) | Operations hub for IT teams: service catalog, Markdown runbooks, incident timelines and global search. |
 
-### Back-end
+## Tech stack
 
-| Projeto | O que demonstra |
+| Area | Technologies |
 | --- | --- |
-| [Task Forge API](https://github.com/pGabrielM/taskforge-api) | API Laravel 13 com Sanctum, escopo por usuário em toda consulta e 27 testes automatizados. |
-| [Op Sphere API](https://github.com/pGabrielM/opsphere-api) | API Node/TypeScript com Express 5, TypeORM, JWT e PostgreSQL, com testes de autenticação e tratamento de erros. |
+| **Stack** | Node.js, TypeScript, Java, Python, React, Next.js, Spring Boot, Laravel |
+| **AI** | Generative AI, LLMs, LLM APIs, RAG, LangChain, AI agents and subagents, MCP, Claude, context engineering, Vercel AI SDK, AI automation, RPA |
 
-### Landing pages
+## Contact
 
-[Clínica Equilíbrio](https://github.com/pGabrielM/clinica-equilibrio) ·
-[Sorriso Vivo](https://github.com/pGabrielM/sorriso-vivo) ·
-[VivaPet](https://github.com/pGabrielM/vivapet) — projetos fictícios de portfólio em Next.js 16, Tailwind CSS 4 e três idiomas.
-
-## Contato
-
-- Portfólio: [letinfo.dev](https://www.letinfo.dev)
-- LinkedIn: [linkedin.com/in/paolinigabriel](https://www.linkedin.com/in/paolinigabriel)
-- E-mail: [pgabriel.miranda@hotmail.com](mailto:pgabriel.miranda@hotmail.com)
+[Portfolio](https://www.letinfo.dev) · [LinkedIn](https://www.linkedin.com/in/paolinigabriel) · [Email](mailto:pgabriel.miranda@hotmail.com)
